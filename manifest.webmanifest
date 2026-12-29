@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "L’Entretien du soir — Hadîth al-Masâ’",
- "short_name": "L’Entretien du soir",
- "description": "Traduction française de « L’Entretien du soir » du Cheikh ʿAbd al-ʿAzîz ibn Bâz : 82 chapitres et 67 questions-réponses, lisibles hors connexion.",
+ "name": "La parole du soir — Hadîth al-Masâ’",
+ "short_name": "La parole du soir",
+ "description": "Traduction française de « La parole du soir » du Cheikh ʿAbd al-ʿAzîz ibn Bâz : 82 chapitres et 67 questions-réponses, lisibles hors connexion.",
  "lang": "fr",
  "dir": "ltr",
  "start_url": "./index.html",

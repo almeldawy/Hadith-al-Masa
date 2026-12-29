@@ -1,4 +1,4 @@
-# L'Entretien du soir — traduction française
+# La parole du soir — traduction française
 
 « حديث المساء من الدروس والمحاضرات والتعليقات » — *Hadîth al-Masâ'*, du Cheikh ʿAbd al-ʿAzîz ibn ʿAbd Allâh ibn Bâz, réuni par Salâh ad-Dîn ibn ʿUthmân ibn Ahmad.
 
